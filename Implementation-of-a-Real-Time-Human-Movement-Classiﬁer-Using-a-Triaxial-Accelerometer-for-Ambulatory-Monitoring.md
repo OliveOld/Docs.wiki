@@ -1,4 +1,4 @@
-# Implementation of a Real-Time Human Movement Classiﬁer Using a Triaxial Accelerometer for Ambulatory Monitoring
+> Summary of the paper
 
 #### Authors
  - Dean M. Karantonis
