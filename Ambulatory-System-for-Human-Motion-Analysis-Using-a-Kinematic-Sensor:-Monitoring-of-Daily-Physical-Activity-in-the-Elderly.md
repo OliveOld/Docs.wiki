@@ -1,4 +1,4 @@
-# Ambulatory System for Human Motion Analysis Using a Kinematic Sensor: Monitoring of Daily Physical Activity in the Elderly
+> Summary of the paper
 
 #### Authors
  - Bijan Najafi* 
