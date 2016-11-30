@@ -22,5 +22,7 @@
 ### 1.2. How to Build
 
 ### 1.3. Importing Library
-[Reference](https://www.arduino.cc/en/hacking/libraries)
+ - https://www.arduino.cc/en/hacking/libraries
+ - http://playground.arduino.cc/Code/Library#WhatArduinoWay
+
 
