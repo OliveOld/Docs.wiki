@@ -1,7 +1,7 @@
 > Summary of the paper
 
 #### Authors
- - Bijan Najafi* 
+ - Bijan Najafi
  - Kamiar Aminian
  - Anisoara Paraschiv-Ionescu
  - François Loew 
